@@ -1,6 +1,6 @@
 # 👋 Olá, eu sou Wesley Xavier
 
-Desenvolvedor em formação com foco em **soluções estruturadas e eficientes**, cursando o 4º semestre de Análise e Desenvolvimento de Sistemas na **FATEC São José dos Campos**. Valorizo a **lógica, matemática e automação inteligente** sobre modismos, buscando resolver problemas reais com código bem projetado, scripts de automação e uma compreensão sólida de infraestrutura e fluxos de dados.
+Desenvolvedor em formação com foco em **soluções estruturadas e eficientes**, cursando o 5º semestre de Análise e Desenvolvimento de Sistemas na **FATEC São José dos Campos**. Valorizo a **lógica, matemática e automação inteligente** sobre modismos, buscando resolver problemas reais com código bem projetado, scripts de automação e uma compreensão sólida de infraestrutura e fluxos de dados.
 
 Atuo como Estagiário Analista na Vivo, onde transformo análises manuais em **processos automatizados** – desenvolvendo dashboards, scripts e integrações (como bots no Telegram) que conectam pessoas a dados de forma ágil. Meu objetivo é migrar para desenvolvimento full-time, projetando sistemas robustos que priorizem simplicidade e eficácia.
 
@@ -13,9 +13,9 @@ Atuo como Estagiário Analista na Vivo, onde transformo análises manuais em **p
 `C#` `.NET` `Python` `JavaScript` `TypeScript` `Java` `React` `Node.js`
 
 **Bancos de Dados:**  
-`MySQL` `MariaDB`
+`MySQL` `MariaDB` `PostgreSQL`
 
-**Ferramentas & Plataformas:**  
+**Tools:**  
 `Git` `GitHub` `Jira` `Figma` `Ollama` `Docker`
 
 ## 🚀 Foco e Desenvolvimento
