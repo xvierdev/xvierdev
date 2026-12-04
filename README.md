@@ -33,13 +33,6 @@ Projeto em equipe desenvolvido na FATEC, em parceria com a Entrenova. Sistema we
 Tecnologias: TypeScript, React, Node.js, Python, Ollama
 Repositório: https://github.com/EquipeEcho/EchoNova
 
-### SchoolManager
-
-Sistema web em Flask e Python com SQLite para cadastro de alunos e turmas, com criar, visualizar, editar e deletar registros.
-
-Tecnologias: Python, Flask, SQLite
-Repositório: https://github.com/xvierdev/SchoolManager
-
 ### ProjetoBot
 
 Projeto em Python para a disciplina de Interação Humano-Computador. Interface em linguagem natural para operações em banco de dados SQLite. A experiência com bots foi aplicada no estágio na Vivo, para facilitar o acesso de técnicos a dados via Telegram.
