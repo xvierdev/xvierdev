@@ -17,12 +17,14 @@ Python, FastAPI, Flask, PostgreSQL, MySQL, MariaDB, SQLite, Docker, Git, GitHub,
 
 ## Projetos em destaque
 
-### Core Agent Telegram
+### Sistema Sigma
 
-Serviço backend em Python com FastAPI para comunicação interna via Telegram. Expõe endpoints de health check e envio de mensagens, com autenticação por ID, integração com banco de dados e execução em Docker. Parte do sistema Sigma, desenvolvido durante o estágio na Vivo.
+Sistema de monitoramento de ocorrências de fibra, desenvolvido durante o estágio na Vivo. Um scraper em Node.js captura a tela de ocorrências e envia via RabbitMQ para uma API FastAPI em Python, que valida os dados com Pydantic e os grava em MariaDB. Um agente FastAPI dispara alertas instantâneos no Telegram e no WhatsApp. Deploy em Docker em servidor Linux, rodando 24 horas.
 
-Tecnologias: Python, FastAPI, Docker, PostgreSQL
-Repositório privado, usado em ambiente interno.
+O sistema legado levava cerca de 10 minutos para notificar uma ocorrência em horário comercial. Com o bot, a notificação passou a ser instantânea, economizando cerca de 10 minutos por ocorrência, e o monitoramento passou a funcionar 24 horas, inclusive de madrugada, sem pausa.
+
+Tecnologias: Python, FastAPI, Node.js, Puppeteer, RabbitMQ, MariaDB, Docker
+Projeto interno, repositório privado.
 
 ### EchoNova
 
