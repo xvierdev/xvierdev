@@ -28,35 +28,31 @@ Projeto interno, repositório privado.
 
 ### EchoNova
 
-Projeto em equipe desenvolvido na FATEC, em parceria com a Entrenova. Plataforma para registro e acompanhamento de problemas urbanos, conectando cidadãos, prefeituras e empresas. Vencedor de hackathon, com integração a um bot de WhatsApp.
+Projeto em equipe desenvolvido na FATEC, em parceria com a Entrenova. Sistema web com API e frontend que aplica entrevistas estruturadas com empresas para gerar diagnósticos sobre necessidades de treinamento, com relatórios personalizados e dashboard.
 
-Tecnologias: Python, PostgreSQL, Docker, N8N, Redis
-
-[EchoNova](https://github.com/EquipeEcho/EchoNova)
+Tecnologias: TypeScript, React, Node.js, Python, Ollama
+Repositório: https://github.com/EquipeEcho/EchoNova
 
 ### ProjetoBot
 
-Projeto em Python para a disciplina de Algoritmos e Lógica de Programação. Um bot com fluxos de conversa e respostas automáticas, feito para aplicar os conceitos da matéria.
+Projeto em Python para a disciplina de Interação Humano-Computador. Interface em linguagem natural para operações em banco de dados SQLite. A experiência com bots foi aplicada no estágio na Vivo, para facilitar o acesso de técnicos a dados via Telegram.
 
-Tecnologias: Python
-
-[ProjetoBot](https://github.com/xvierdev/ProjetoBot)
+Tecnologias: Python, SQLite, Ollama
+Repositório: https://github.com/xvierdev/ProjetoBot
 
 ### EnglishTerminal
 
 Plataforma em Python para aprendizado de inglês, com exercícios no terminal. É o repositório com mais estrelas do meu perfil.
 
 Tecnologias: Python
-
-[EnglishTerminal](https://github.com/xvierdev/EnglishTerminal)
+Repositório: https://github.com/xvierdev/EnglishTerminal
 
 ## Formação
 
-- FATEC São José dos Campos — Análise e Desenvolvimento de Sistemas (em andamento)
-- Estágio na Vivo — Analista (em andamento)
+- Análise e Desenvolvimento de Sistemas - FATEC São José dos Campos
+- Estágio obrigatório na Vivo / Telefônica Brasil
 
 ## Contato
 
 - Email: wesley.xvier@gmail.com
-- LinkedIn: [linkedin.com/in/xvierbr](https://www.linkedin.com/in/xvierbr/)
-- GitHub: [@xvierdev](https://github.com/xvierdev)
+- LinkedIn: https://www.linkedin.com/in/xvierbr/
